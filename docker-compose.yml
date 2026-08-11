@@ -1,0 +1,9 @@
+services:
+  web:
+    build: .
+    container_name: bangna_logbook_app
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+    restart: always
